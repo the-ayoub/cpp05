@@ -21,7 +21,7 @@ all: dir $(NAME)
 
 $(NAME): Makefile $(OBJS)
 	@$(CC) $(CFLAGS) $(OBJS) -o $@
-	@echo "\033[1;33mCPP04 EX02 [✔]\033[0m"
+	@echo "\033[1;33mCPP05 EX02 [✔]\033[0m"
 
 
 $(OBJDIR)/%.o: %.cpp $(HEADERS) Makefile
